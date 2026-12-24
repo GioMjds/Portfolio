@@ -1,5 +1,3 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
-
 ## AI Portfolio Chatbot
 
 This project includes a global, docked AI assistant that answers only from portfolio content (about, skills, projects, certifications, services, and homepage highlights).
@@ -75,9 +73,11 @@ JSON fallback response (non-stream), used when streaming cannot be initialized:
 ### Debugging chunking and typing behavior
 
 1. In the browser console, enable client debug logs:
+
    ```js
-   localStorage.setItem('assistant-stream-debug', '1')
+   localStorage.setItem('assistant-stream-debug', '1');
    ```
+
 2. Reload, send a prompt, and watch console entries like:
    - `[assistant-stream][client] chunk-received` (arrival cadence and chunk size)
    - `[assistant-stream][client] stream-finished` (chunk totals vs rendered totals)
@@ -86,8 +86,9 @@ JSON fallback response (non-stream), used when streaming cannot be initialized:
    - `[assistant-chat] stream-chunk`
    - `[assistant-chat] response-success-stream`
 5. Disable client debug logs when done:
+
    ```js
-   localStorage.removeItem('assistant-stream-debug')
+   localStorage.removeItem('assistant-stream-debug');
    ```
 
 ### Vercel deployment notes
